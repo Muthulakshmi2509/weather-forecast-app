@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <img src="logo.png" alt="Weather Forecast logo" class="logo">
+    <h1>Weather Forecast</h1>
+    <form id="searchForm">
+      <input id="cityInput" type="text" placeholder="Search a city..." required>
+      <button type="submit">Search</button>
+    </form>
+    <p id="message" role="status" aria-live="polite"></p>
+    <section id="current" hidden>
+      <h2 id="place"></h2>
+      <div id="icon" class="icon"></div>
+      <div id="temp" class="temp"></div>
+      <p id="desc"></p>
+      <p id="extra"></p>
+    </section>
+    <section id="forecast" class="forecast"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
